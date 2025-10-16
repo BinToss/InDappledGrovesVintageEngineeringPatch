@@ -1,8 +1,8 @@
 echo "Generating mod archive from: $(pwd)"
 
 # Extract data from modinfo.json using jq
-VERSION=$(jq -r '.version' modinfo.json)
-MODID=$(jq -r '.modid' modinfo.json)
+VERSION=$(jq -r '.version' src/modinfo.json)
+MODID=$(jq -r '.modid' src/modinfo.json)
 
 echo "Mod ID: ${MODID}"
 echo "Version: ${VERSION}"
@@ -12,10 +12,10 @@ rm -rf Releases
 mkdir Releases
 
 # Define mod version and output file name inside Releases folder
-OUTPUT="Releases/${MODID}_${VERSION}.zip"
+OUTPUT="../Releases/${MODID}_${VERSION}.zip"
 
 # Build the argument list for zip command starting with default excludes
-set -- "-r" "$OUTPUT" "./" "-x" "Releases/*" "-x" "scripts/" "-x" ".*" "-x" "*/.*" 
+set -- "-r" "$OUTPUT" "./" "-x" "Releases/*" "-x" "scripts/" "-x" ".*" "-x" "*/.*"
 
 # Read additional exclude patterns from the .zipignore file if it exists
 if [ -f .zipignore ]; then
@@ -33,5 +33,7 @@ fi
 
 echo "Building mod archive..."
 # Execute zip with the built argument list.
+pushd src
 zip "$@"
+popd
 echo "Mod archive created: ${OUTPUT}"
