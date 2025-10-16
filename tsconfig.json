@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "target": "ES2024",
+    "strict": true,
+    "sourceMap": true,
+    "outDir": "_tsout",
+    "composite": true,
+    "noImplicitAny": true,
+    "noErrorTruncation": true
+  },
+  "exclude": [
+    "node_modules",
+    "**/node_modules/*"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "nickdemayo.vscode-json-editor",
+    "arcanis.vscode-zipfs",
+    "dbaeumer.vscode-eslint",
+    "logerfo.json-trimmer",
+    "joshuapoehls.json-escaper"
+  ]
+}

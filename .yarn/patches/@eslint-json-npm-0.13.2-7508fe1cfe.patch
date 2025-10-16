@@ -1,0 +1,87 @@
+diff --git a/dist/cjs/index.d.cts b/dist/cjs/index.d.cts
+index e13c787fdc4b806877d68a5cbe35426219f9879e..25272c78ee0329ba62ad2f7d8929f6e39e529e5e 100644
+--- a/dist/cjs/index.d.cts
++++ b/dist/cjs/index.d.cts
+@@ -208,21 +208,21 @@ export class JSONSourceCode extends TextSourceCodeBase<{
+     }): Token | null;
+     #private;
+ }
+-declare namespace plugin {
+-    export namespace meta {
+-        let name: string;
+-        let version: string;
+-    }
+-    export namespace languages {
+-        let json: JSONLanguage;
+-        let jsonc: JSONLanguage;
+-        let json5: JSONLanguage;
+-    }
+-    export { rules };
+-    export namespace configs {
+-        namespace recommended {
+-            export let plugins: {};
+-            export { rules$1 as rules };
++declare const plugin: {
++    meta: {
++        name: string,
++        version: string,
++    },
++    languages: {
++       json: JSONLanguage,
++        jsonc: JSONLanguage,
++        json5: JSONLanguage,
++    },
++    rules: typeof rules,
++     configs: {
++         recommended: {
++            plugins: {},
++            rules: typeof rules$1 
+         }
+     }
+ }
+@@ -277,4 +277,3 @@ declare const rules$1: {
+     readonly "json/no-unsafe-values": "error";
+ };
+ import { VisitNodeStep } from '@eslint/plugin-kit';
+-export { plugin as default };
+diff --git a/dist/esm/index.d.ts b/dist/esm/index.d.ts
+index 7554deafd25d3923e533e085c194f23cd3f9e985..fb74d1a61ec79215a87074faac9cdaea8139b5ac 100644
+--- a/dist/esm/index.d.ts
++++ b/dist/esm/index.d.ts
+@@ -208,21 +208,21 @@ export class JSONSourceCode extends TextSourceCodeBase<{
+     }): Token | null;
+     #private;
+ }
+-declare namespace plugin {
+-    export namespace meta {
+-        let name: string;
+-        let version: string;
+-    }
+-    export namespace languages {
+-        let json: JSONLanguage;
+-        let jsonc: JSONLanguage;
+-        let json5: JSONLanguage;
+-    }
+-    export { rules };
+-    export namespace configs {
+-        namespace recommended {
+-            export let plugins: {};
+-            export { rules$1 as rules };
++declare const plugin: {
++    meta: {
++        name: string,
++        version: string,
++    },
++    languages: {
++       json: JSONLanguage,
++        jsonc: JSONLanguage,
++        json5: JSONLanguage,
++    },
++    rules: typeof rules,
++     configs: {
++         recommended: {
++            plugins: {},
++            rules: typeof rules$1 
+         }
+     }
+ }

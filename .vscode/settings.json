@@ -1,0 +1,42 @@
+{
+  "[json]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "dbaeumer.vscode-eslint"
+  },
+  "search.exclude": {
+    "**/.yarn": true,
+    "**/.pnp.*": true
+  },
+  "eslint.nodePath": ".yarn/sdks",
+  "typescript.tsdk": ".yarn/sdks/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "eslint.probe": [
+    "javascript",
+    "json",
+    "jsonc",
+    "markdown",
+    "typescript"
+  ],
+  "eslint.validate": [
+    "javascript",
+    "json",
+    "jsonc",
+    "markdown",
+    "typescript"
+  ],
+  "eslint.format.enable": true,
+  "eslint.options": {
+    "cache": true
+  }
+}
