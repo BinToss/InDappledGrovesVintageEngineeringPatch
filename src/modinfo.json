@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/BinToss/VintageStory.ModInfo.schema/refs/heads/main/VintageStory.ModInfo.schema.json",
+  "type": "content",
+  "modid": "vintengindappledgrovespatch",
+  "name": "Vintage Engineering + In Dappled Groves Patch",
+  "side": "Universal",
+  "authors": [
+    "BinToss"
+  ],
+  "description": "A JSON patch for crafting VE log splitters with IDG axe heads. May include other patches at a later date.",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "",
+    "vinteng": "",
+    "indappledgroves": ""
+  }
+}
